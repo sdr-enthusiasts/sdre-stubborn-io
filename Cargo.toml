@@ -1,7 +1,7 @@
 [package]
 name = "sdre-stubborn-io"
 version = "0.7.2"
-authors = ["David Raifaizen <david.raifaizen@protonmail.com>", "Fred Clausen"]
+# Authors: David Raifaizen <david.raifaizen@protonmail.com>, Fred Clausen
 edition = "2024"
 rust-version = "1.85"
 description = "Forked from https://github.com/craftytrickster/stubborn-io. io traits/structs that automatically recover from potential disconnections/interruptions."
